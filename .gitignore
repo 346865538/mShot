@@ -1,0 +1,4 @@
+# Xcode user-specific files
+ScreenshotTool.xcodeproj/project.xcworkspace/xcuserdata/
+ScreenshotTool.xcodeproj/xcuserdata/
+*.xcuserstate
